@@ -1,0 +1,9 @@
+name: Ribalca
+main: com.ribalca.RibalcaPlugin
+version: 1.0
+api-version: 1.21
+commands:
+  fishR:
+    description: Spawn a particle circle at coordinates
+    usage: /fishR <x> <y> <z>
+description: Fishing plugin with particle effects for bodies of water.
